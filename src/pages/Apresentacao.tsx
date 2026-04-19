@@ -19,7 +19,7 @@ export function Apresentacao() {
             Desenvolvedor Full Stack e aluno formando do curso técnico em
             Informática na <strong>ETEAC - FAETEC</strong>. Atualmente, estou no
             3º ano, dedicando-me ao aperfeiçoamento de lógica e linguagens
-            modernas.
+            modernas, <strong>Futuro dev👨‍💻</strong>.
           </p>
 
           <div className="details-container">
@@ -33,8 +33,8 @@ export function Apresentacao() {
                   <strong>Linguagens:</strong> JavaScript e TypeScript
                 </li>
                 <li>
-                  <strong>Especialidades:</strong> Desenvolvimento de Dashboards
-                  e Integração de APIs
+                  <strong>Especialidades:</strong> Desenvolvimento de projetos e
+                  Integração de APIs
                 </li>
               </ul>
             </details>
@@ -58,6 +58,19 @@ export function Apresentacao() {
                 <li>
                   <strong>Currency Converter:</strong> Conversor de moedas em
                   tempo real utilizando integração com APIs.
+                </li>
+                <li>
+                  {" "}
+                  <p>
+                    Acesse meu{" "}
+                    <a
+                      href="https://github.com/MarcosMendes642"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      GitHub
+                    </a>
+                  </p>
                 </li>
               </ul>
             </details>

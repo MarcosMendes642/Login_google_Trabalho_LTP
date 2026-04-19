@@ -310,7 +310,15 @@ details ul {
 details li {
   margin-bottom: 0.4rem;
 }
-
+details a {
+  color: inherit; /* Puxa a cor do texto do parágrafo */
+  text-decoration: none; /* Remove o sublinhado, se preferir */
+  font-weight: bold;
+}
+details a:hover {
+  text-decoration: underline; /* Adiciona o sublinhado só quando passar o mouse */
+  color: #007bff;
+}
 .orientacao-text {
   margin-top: 2rem !important;
   font-size: 0.85rem;
